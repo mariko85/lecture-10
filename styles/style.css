@@ -1,0 +1,143 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+.conteiner{
+    max-width: 1440px;
+    width: 100%;
+    margin: 0 auto;
+    font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+
+
+.flexrow{
+    display: flex;
+    flex-direction: row;
+}
+
+.flexcolumn{
+    display: flex;
+    flex-direction: column;
+}
+
+.align-center{
+    display: flex;
+   align-items: center;
+}
+
+
+.justify-center{
+    display: flex;
+ justify-content: center;
+}
+
+.header_conteiner{
+    height: 80px;
+    gap: 33px;
+    font-size: 16px;
+    line-height: 24px;
+    font-weight: 600;
+    columns: #333333;
+}
+
+.header_nav ul{
+    gap: 24px;
+}
+
+
+
+/* commitment-section */
+
+.commitment_img{
+    background-image: url(../images/main-image.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+    width: 1440px;
+    height: 480px;
+}
+
+
+
+.product-section{
+    background-color: #658C4A;
+    color: #FFFFFF;
+    height: 744px;
+    width: 1440px;
+
+}
+
+
+.products_title h2 {
+    font-weight: 700;
+    font-size: 48px;
+    line-height: 100%;
+    
+}
+
+.products_title h4 {
+    font-size: 20px;
+    line-height: 28px;
+    color: #E6E6E6;
+    margin-top: 8px;
+}
+
+
+
+.product_card {
+    padding-top: 40px;
+    gap: 24px;
+}
+.product_div{
+  padding: 80px 60px;
+}
+.card_size{
+    height: 448px;
+    width: 312px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    border-radius: 25px;
+    border: none;
+}
+
+
+.card_size img{
+    border-radius: 25px;
+    border: none;
+
+}
+
+
+.footer_div{
+    align-items:start;
+    padding: 57px 138px 80px 138px;
+}
+
+.footer_div  div{
+    width: 260px;
+}
+
+.footer_div div ul, .footer_div div {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.footer_div div h3{
+    color: #658C4A;
+    font-size: 20px;
+    font-weight: 600;
+    line-height: 28px;
+}
+
+
+
+
+.footer_div div ul {
+   color: #333333;
+   font-size: 16px;
+    font-weight: 600;
+    line-height: 24px;
+}
